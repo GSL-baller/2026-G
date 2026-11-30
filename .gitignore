@@ -1,0 +1,101 @@
+# ==============================================
+# STM32CubeMX 相关
+# ==============================================
+*.ioc.bak
+.MX_UserCache/
+cubemx_backup_*.zip
+# CubeMX 自动生成的临时日志
+*.log
+# 不要忽略 .ioc 工程文件！
+
+# ==============================================
+# Keil MDK 编译输出 & 调试文件（核心）
+# ==============================================
+# 编译输出目录（一般MDK默认Objects / Listings）
+Objects/
+Listings/
+RTE/
+Debug/
+DebugConfig/
+Release/
+
+# 目标文件
+*.axf
+*.elf
+*.hex
+*.bin
+*.srec
+*.out
+*.map
+*.htm
+*.crf
+*.d
+*.dep
+*.o
+*.obj
+*.lst
+*.lnp
+*.sct
+*.scvd
+*.tra
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.bak
+*._i
+*.dbg
+*.elf.map
+
+# Keil 调试、在线仿真相关
+*.ini
+*.mem
+*.rpv
+*.sav
+*.stm32
+JLinkLog.txt
+JLinkSettings.ini
+
+# ==============================================
+# 源码相关临时文件
+# ==============================================
+*~
+*.swp
+*.swo
+# 编辑器缓存
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+
+# ==============================================
+# 信号测试分析 上位机/配套脚本（按需）
+# 如果你有Python上位机、数据采集脚本、测试日志
+# ==============================================
+# 采集出来的原始信号数据、csv、测试报告
+*.csv
+*.dat
+*.txt
+*.png
+*.jpg
+*.pdf
+test_data/
+result/
+log/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# ==============================================
+# 其他杂项
+# ==============================================
+*.zip
+*.rar
+*.7z
+*.tar.gz
+# 硬件相关：PCB导出gerber、BOM导出（按需放开）
+# *.Gerber
+# *.BOM
